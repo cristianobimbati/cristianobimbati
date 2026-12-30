@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Name | Governance Engine |
-| Domain | governance.skunkx.io · public entry [skunkx.io](https://skunkx.io) |
+| Domain | [governance.skunkx.io](https://governance.skunkx.io) |
 | Status | Private · Live |
 
 ## Problem

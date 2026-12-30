@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Name | SkunkX Account |
-| Domain | account.skunkx.io · public entry [skunkx.io](https://skunkx.io) |
+| Domain | [account.skunkx.io](https://account.skunkx.io) |
 | Status | Private · Active |
 
 ## Problem

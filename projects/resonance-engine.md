@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Name | Resonance Engine |
-| Domain | resonance.skunkx.io · public entry [skunkx.io](https://skunkx.io) |
+| Domain | [resonance.skunkx.io](https://resonance.skunkx.io) |
 | Status | Private · Active |
 
 ## Problem

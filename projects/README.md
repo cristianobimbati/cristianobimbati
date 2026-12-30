@@ -7,9 +7,9 @@ Active systems. Source repositories are private.
 | Personal Branding | Cristiano Bimbati | [cristiano.bimbati.it](https://cristiano.bimbati.it) | Private · Live | [cristiano-bimbati.md](./cristiano-bimbati.md) |
 | BCIHC · Corporate | BCIHC Inc. | [bcihc.com](https://bcihc.com) | Private · Live | [bcihc.md](./bcihc.md) |
 | SkunkX PaaS | SkunkX | [skunkx.io](https://skunkx.io) | Private · Live | [skunkx.md](./skunkx.md) |
-| SkunkX PaaS | SkunkX Account | [skunkx.io](https://skunkx.io) | Private · Active | [skunkx-account.md](./skunkx-account.md) |
-| SkunkX PaaS | Governance Engine | [skunkx.io](https://skunkx.io) | Private · Live | [governance-engine.md](./governance-engine.md) |
-| SkunkX PaaS | Resonance Engine | [skunkx.io](https://skunkx.io) | Private · Active | [resonance-engine.md](./resonance-engine.md) |
+| SkunkX PaaS | SkunkX Account | [account.skunkx.io](https://account.skunkx.io) | Private · Active | [skunkx-account.md](./skunkx-account.md) |
+| SkunkX PaaS | Governance Engine | [governance.skunkx.io](https://governance.skunkx.io) | Private · Live | [governance-engine.md](./governance-engine.md) |
+| SkunkX PaaS | Resonance Engine | [resonance.skunkx.io](https://resonance.skunkx.io) | Private · Active | [resonance-engine.md](./resonance-engine.md) |
 | My Furry Buddy | Masterbrand | [myfurrybuddy.com](https://www.myfurrybuddy.com) | Private · Live | [my-furry-buddy.md](./my-furry-buddy.md) |
 | My Furry Buddy | Shop | [shop.myfurrybuddy.com](https://shop.myfurrybuddy.com) | Private · Live | [mfb-shop.md](./mfb-shop.md) |
 | My Furry Buddy | Community | [community.myfurrybuddy.com](https://community.myfurrybuddy.com) | Private · Live | [mfb-community.md](./mfb-community.md) |
