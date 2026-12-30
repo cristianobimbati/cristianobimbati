@@ -6,6 +6,7 @@ Using AI to turn constructs into vertical systems.
 - Designing and building **vertical ecosystems**, multi-agent architectures, and governance engines.
 - Turning abstract models into isolated, production-ready systems through focused **Smart Pods** and **Innovation Squads**.
 - Most of my active work lives in private repositories.
+- Project catalog: [projects/README.md](./projects/README.md)
 
 ---
 
